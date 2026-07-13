@@ -1,0 +1,19 @@
+# Ingested and Cleaned Datasets
+database/cleaned_data/
+open+university+learning+analytics+dataset/
+
+# Raw zip files and general CSVs
+*.zip
+*.csv
+
+# Media assets (videos in workspace)
+*.mp4
+
+# Temporary files & logs
+*.log
+.agents/
+.gemini/
+.idea/
+.vscode/
+venv/
+__pycache__/
